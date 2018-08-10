@@ -1,5 +1,3 @@
-# Lab Descriptions
-
 This page contains brief lists of topics for each Foundations of Applied Mathematics lab, organized by lab manual.
 
 ### [Python Essentials](https://github.com/Foundations-of-Applied-Mathematics/Labs/raw/master/docs/PythonEssentials.pdf)
